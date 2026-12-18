@@ -211,6 +211,19 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;display:block}
 .meta .cat{color:var(--teal)}
 .rate{font-size:12px;font-weight:800;padding:3px 9px;border-radius:6px;background:var(--gold);color:#172337;letter-spacing:.04em}
 .cos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.co{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:6px 12px;border-radius:10px;background:var(--alt);border:1px solid var(--line);font:800 14px/1.1 Manrope,sans-serif;color:var(--ink);letter-spacing:.01em}.co img{height:20px;width:auto;display:block}.co i{width:8px;height:8px;border-radius:2px;background:var(--gold);font-style:normal}.co.lg{background:#fff;border-color:#e2e6ec;padding:6px 14px;min-height:44px}.co.lg img{height:28px;max-width:150px;object-fit:contain}.co.lg img[src*="itc-hotels"],.co.lg img[src*="the-leela"],.co.lg img[src*="runwal"]{height:52px;max-width:180px}.co.dk{background:#172337;border-color:#172337}.dh .co.lg{background:#fff}.dh .co.dk{background:#0f1724;border-color:#ffffff2e}.dh .co{background:#ffffff14;border-color:#ffffff2e;color:#fff}
+.glance{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,40px);margin-top:30px;padding:clamp(20px,2.6vw,30px);border-radius:20px;background:var(--navy);color:#fff}
+.gnum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px}
+.gnum div{border-left:2px solid var(--gold);padding-left:12px}.gnum b{display:block;font:600 clamp(28px,3vw,38px)/1 "Playfair Display",serif;color:#fff}.gnum small{display:block;margin-top:6px;color:#b4bfcd;font-size:13px}
+.gcov h3{color:#fff;font-size:19px;margin-bottom:4px}.gcov p{color:#93a1b4;font-size:13px;margin:0 0 12px}
+.gbar{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px;color:#dfe5ee;padding:5px 0;background:none;border:0;width:100%;text-align:left;cursor:pointer;font-family:inherit}
+.gbar .tr{height:10px;border-radius:5px;background:#ffffff14;overflow:hidden}.gbar .tr i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#287f83,#4fb1b5)}
+.gbar em{font-style:normal;font-size:12.5px;color:#b89b65;font-weight:700}.gbar:hover span:first-child{color:#fff;text-decoration:underline}
+.kfm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:6px 0 16px}
+.kfm div{background:var(--alt);border-radius:12px;padding:12px}.kfm b{display:block;font:600 20px/1.1 "Playfair Display",serif;color:var(--teal)}.kfm small{display:block;margin-top:5px;font-size:12.5px;color:var(--soft);line-height:1.35}
+.kq{border-left:3px solid var(--gold);padding:4px 0 4px 14px;margin:0 0 18px;font-size:14.5px;color:var(--ink)}.kq span{display:block;font-size:12px;font-weight:800;color:var(--goldink);margin-bottom:3px}
+.k1{display:flex;align-items:baseline;gap:8px;margin:2px 0 16px;padding:10px 12px;border-radius:10px;background:var(--alt)}.k1 b{font:600 19px "Playfair Display",serif;color:var(--teal);white-space:nowrap}.k1 small{font-size:13px;color:var(--soft)}
+@media(max-width:860px){.glance{grid-template-columns:1fr}}
+@media(max-width:520px){.kfm{grid-template-columns:1fr 1fr}.gbar{grid-template-columns:110px minmax(0,1fr) auto}}
 .rb h3{font-size:23px;margin-bottom:10px}.rb p{color:var(--soft);font-size:15px}
 .rb .btn{margin-top:auto;align-self:flex-start;min-height:44px;padding:9px 18px;font-size:14px}
 .note{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft);background:var(--alt);border-radius:12px;padding:12px 16px;max-width:720px;margin-top:22px}
@@ -224,6 +237,15 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;display:block}
   <h2>Research, Analysis &amp; Investment Insights.</h2>
   <p class="lead">Analytical thinking applied to real business and investment questions — from initiating-style equity research to bank-style credit appraisal and AI-assisted IPO document review.</p>
   <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Ratings, prices and multiples shown are historical, as of each study's original 2026 research date. They are not current market data or investment advice.</span></div>
+  <div class="glance" aria-label="Research at a glance">
+   <div class="gnum">
+    <div><b>7</b><small>studies across equity, credit, IPO, M&amp;A and AI</small></div>
+    <div><b>3</b><small>rated calls — 1 REDUCE, 2 SELL (2026)</small></div>
+    <div><b>~35</b><small>pages in each equity research report</small></div>
+    <div><b>611</b><small>pages of offer document reviewed by my AI engine</small></div>
+   </div>
+   <div class="gcov"><h3>Coverage by sector</h3><p>Select a sector to filter the studies below.</p><div id="gcov"></div></div>
+  </div>
   <div class="filters" id="rfilters" role="group" aria-label="Filter research"></div>
   <div class="rgrid" id="rgrid"></div>
   <div style="margin-top:34px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" data-link="driveFolder" target="_blank" rel="noopener" href="#">Open the research library (Google Drive)</a></div>
@@ -788,13 +810,21 @@ $('#trk').innerHTML=TAPE.map(tapeItem).join('')+TAPE.map(tapeItem).join('').repl
 
 $('#quad').innerHTML=FOCUS.map(f=>`<div class="qc">${ico(f[0],"")}<h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
 $('#xgrid').innerHTML=EXPERTISE.map((x,i)=>`<button class="xc" data-x="${i}">${ico(x[0])}<h3>${x[1]}</h3><p>${x[2]}</p><div>${x[3].map(t=>`<span class="pill">${t}</span>`).join('')}</div><span class="go">${x[4]==="products"?"See the products":"See the work"} ${arrow}</span></button>`).join('');
+const SECT={"itc-hotels":"Hospitality","leela-palaces":"Hospitality","endurance-technologies":"Auto components","endurance-credit-appraisal":"Auto components","lg-electronics-ipo":"Consumer durables","honeywell-elster":"Industrial technology","runwal-drhp-intelligence":"Real estate"};
 let rcat="All";
-function rcard(c){return `<article class="rc${c.feat&&rcat==="All"?" feat":""}"><div class="cv">${cover(c.cover)}</div><div class="rb">${c.co?`<div class="cos" aria-label="Company">${c.co.map((n,i)=>`<span class="co${c.logos&&c.logos[i]?" lg"+(/endurance/.test(c.logos[i])?" dk":""):""}">${c.logos&&c.logos[i]?`<img src="${c.logos[i]}" alt="${n} logo" loading="lazy">`:`<i aria-hidden="true"></i>${n}`}</span>`).join('')}</div>`:""}<div class="meta"><span class="cat">${c.label}</span><span>· ${c.year}</span>${c.rating?`<span class="rate">${c.rating}</span><span class="dated">as of ${c.asof||"research date"}</span>`:""}</div><h3>${c.title}</h3><p>${c.sum.split(/(?<=\.)\s/)[0].replace(/ — .*$/,".")}</p><a class="btn" href="#case-${c.id}">View Project ${arrow}</a></div></article>`}
+let rsect=null;
+function rcard(c){return `<article class="rc${c.feat&&rcat==="All"?" feat":""}"><div class="cv">${cover(c.cover)}</div><div class="rb">${c.co?`<div class="cos" aria-label="Company">${c.co.map((n,i)=>`<span class="co${c.logos&&c.logos[i]?" lg"+(/endurance/.test(c.logos[i])?" dk":""):""}">${c.logos&&c.logos[i]?`<img src="${c.logos[i]}" alt="${n} logo" loading="lazy">`:`<i aria-hidden="true"></i>${n}`}</span>`).join('')}</div>`:""}<div class="meta"><span class="cat">${c.label}</span><span>· ${c.year}</span>${c.rating?`<span class="rate">${c.rating}</span><span class="dated">as of ${c.asof||"research date"}</span>`:""}</div><h3>${c.title}</h3><p>${c.sum.split(/(?<=\.)\s/)[0].replace(/ — .*$/,".")}</p>${c.feat&&rcat==="All"&&!rsect?`<div class="kfm">${c.figs.slice(0,3).map(f=>`<div><b>${f[0]}</b><small>${f[1]}</small></div>`).join('')}</div><p class="kq"><span>Key finding</span>${c.find[c.find.length-1]}</p>`:`<div class="k1"><b>${c.figs[0][0]}</b><small>${c.figs[0][1]}</small></div>`}<a class="btn" href="#case-${c.id}">View Project ${arrow}</a></div></article>`}
 function drawR(){
- $('#rfilters').innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===rcat}" data-c="${c}">${c}</button>`).join('');
- $('#rgrid').innerHTML=CASES.filter(c=>rcat==="All"||c.cat===rcat).map(rcard).join('');
+ $('#rfilters').innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===rcat&&!(rsect&&c==="All")}" data-c="${c}">${c}</button>`).join('');
+ $('#rgrid').innerHTML=CASES.filter(c=>(rcat==="All"||c.cat===rcat)&&(!rsect||SECT[c.id]===rsect)).map(rcard).join('');
 }
 drawR();
+/* research at a glance: sector coverage (counts come from CASES) */
+const sc={};CASES.forEach(c=>{const s=SECT[c.id];if(s)(sc[s]=sc[s]||[]).push(c)});
+const smax=Math.max(...Object.values(sc).map(a=>a.length));
+$('#gcov').innerHTML=Object.entries(sc).sort((a,b)=>b[1].length-a[1].length).map(([s,a])=>`<button type="button" class="gbar" data-s="${s}"><span>${s}</span><span class="tr"><i style="width:${a.length/smax*100}%"></i></span><em>${a.length} ${a.length>1?"studies":"study"}</em></button>`).join('');
+$('#gcov').addEventListener('click',e=>{const b=e.target.closest('.gbar');if(!b)return;rsect=rsect===b.dataset.s?null:b.dataset.s;rcat="All";drawR()});
+
 $('#rfilters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){rcat=b.dataset.c;drawR()}});
 $('#plist').innerHTML=PRODUCTS.map(p=>`<div class="prow"><figure class="pv" style="margin:0"><div class="bar"><i></i><i></i><i></i><span>${p.url.replace(/^https?:\/\//,'')}</span></div>${p.image?`<img src="${p.image}" alt="${p.title} — Overview screen of the live demo" width="${p.iw}" height="${p.ih}" loading="lazy" style="width:100%;height:auto">`:shot(p.shot)}<figcaption>${p.image?(p.caption||"Screenshot of the live demo — synthetic data"):"Schematic preview — open the live demo for the real app"}</figcaption></figure><div><span class="ptag">${p.cat} · ${p.when}</span><h3>${p.title}</h3><p class="d">${p.desc}</p><div class="hl">${p.hl.map(h=>`<div><b>${h[0]}</b><small>${h[1]}</small></div>`).join('')}</div><div class="feat-l">${p.feats.map(f=>`<span>${f}</span>`).join('')}</div><div class="ctas"><a class="btn g" href="#product-${p.id}">View Project ${arrow}</a><a class="btn" href="${p.url}" target="_blank" rel="noopener">${p.urlLabel} ${ext}</a></div></div></div>`).join('');
 $('#ogrid').innerHTML=OTHER.map(o=>`<div class="oc"><span class="t">${o[0]}</span><h3>${o[1]}</h3><p>${o[2]}</p>${o[3].length?`<div class="k">${o[3].map(k=>`<div><b>${k[0]}</b><small>${k[1]}</small></div>`).join('')}</div>`:""}<p style="margin-top:12px;font-size:12.5px;color:#93a1b4">${o[4]}</p></div>`).join('');
