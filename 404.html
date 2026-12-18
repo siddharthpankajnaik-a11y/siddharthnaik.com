@@ -197,7 +197,7 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;display:block}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;font-weight:700;color:var(--soft);margin-bottom:12px}
 .meta .cat{color:var(--teal)}
 .rate{font-size:12px;font-weight:800;padding:3px 9px;border-radius:6px;background:var(--gold);color:#172337;letter-spacing:.04em}
-.cos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.co{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:6px 12px;border-radius:10px;background:var(--alt);border:1px solid var(--line);font:800 14px/1.1 Manrope,sans-serif;color:var(--ink);letter-spacing:.01em}.co img{height:20px;width:auto;display:block}.co i{width:8px;height:8px;border-radius:2px;background:var(--gold);font-style:normal}.dh .co{background:#ffffff14;border-color:#ffffff2e;color:#fff}
+.cos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.co{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:6px 12px;border-radius:10px;background:var(--alt);border:1px solid var(--line);font:800 14px/1.1 Manrope,sans-serif;color:var(--ink);letter-spacing:.01em}.co img{height:20px;width:auto;display:block}.co i{width:8px;height:8px;border-radius:2px;background:var(--gold);font-style:normal}.co.lg{background:#fff;border-color:#e2e6ec;padding:6px 14px;min-height:44px}.co.lg img{height:28px;max-width:150px;object-fit:contain}.co.lg img[src*="itc-hotels"],.co.lg img[src*="the-leela"],.co.lg img[src*="runwal"]{height:52px;max-width:180px}.co.dk{background:#172337;border-color:#172337}.dh .co.lg{background:#fff}.dh .co.dk{background:#0f1724;border-color:#ffffff2e}.dh .co{background:#ffffff14;border-color:#ffffff2e;color:#fff}
 .rb h3{font-size:23px;margin-bottom:10px}.rb p{color:var(--soft);font-size:15px}
 .rb .btn{margin-top:auto;align-self:flex-start;min-height:44px;padding:9px 18px;font-size:14px}
 .note{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft);background:var(--alt);border-radius:12px;padding:12px 16px;max-width:720px;margin-top:22px}
@@ -595,7 +595,7 @@ const EXPERTISE=[
 ];
 const CATS=["All","Equity Research","Credit Analysis","Capital Markets","M&A Research","AI & Analytics"];
 const CASES=[
- {id:"itc-hotels",co:["ITC Hotels"],title:"ITC Hotels Ltd",cat:"Equity Research",label:"Equity research & valuation",year:"2026",ctx:"Tutedude AI-based financial modelling project",rating:"REDUCE",asof:"17 Nov 2026",feat:true,cover:"hotel",
+ {id:"itc-hotels",logos:["assets/logos/itc-hotels.svg"],co:["ITC Hotels"],title:"ITC Hotels Ltd",cat:"Equity Research",label:"Equity research & valuation",year:"2026",ctx:"Tutedude AI-based financial modelling project",rating:"REDUCE",asof:"17 Nov 2026",feat:true,cover:"hotel",
   sum:"A driver-based financial model, five-year forecast and DCF valuation of ITC Hotels, built in Tutedude's AI-based financial modelling project — then turned into an initiating-style research report that asked what the share price already assumed.",
   figs:[["₹150","Blended DCF value per share"],["₹174","CMP on 16 Nov 2026 (₹155 on 8 Oct 2026)"],["~17%","More EBITDA implied by ₹174 than modelled"],["₹7,029 cr","FY31E revenue · 11.2% CAGR"]],
   bars:[["DCF · Gordon growth",123],["DCF · exit multiple",176],["Blended DCF value",150,1],["CMP · 8 Oct 2026",155],["CMP · 16 Nov 2026",174]],barMax:200,barPre:"₹",barUnit:"",barTitle:"Value per share vs market price",
@@ -604,7 +604,7 @@ const CASES=[
   find:["Revenue grows at an 11.2% CAGR to ₹7,029 cr by FY31E, with the EBITDA margin rising from 34.4% to 36.4% as fee income and operating leverage build.","8 Oct 2026 (model and deck): the blended DCF value of ₹150 sat close to the ₹155 market price — fairly valued.","17 Nov 2026 (report): after a strong Q2 FY27 the price had reached ₹174, about 17% more EBITDA than modelled and 14% above the ₹150 value — so the report rated the stock REDUCE."],
   deliv:["12-slide valuation presentation (8 Oct 2026)","11-sheet financial model: dashboard, assumptions, three statements, ratios, valuation and charts","~35-page equity research report (17 Nov 2026)"],
   docs:[["Equity research report",D.itc],["Valuation presentation (.pptx)","assets/ITC_Hotels_Valuation_Deck.pptx"],["Financial model (.xlsx)","assets/ITC_Hotels_Financial_Model.xlsx"]]},
- {id:"leela-palaces",co:["The Leela"],title:"The Leela Palaces, Hotels & Resorts",cat:"Equity Research",label:"Luxury hospitality research",year:"2026",ctx:"Research project",rating:"SELL",cover:"palace",
+ {id:"leela-palaces",logos:["assets/logos/the-leela.svg"],co:["The Leela"],title:"The Leela Palaces, Hotels & Resorts",cat:"Equity Research",label:"Luxury hospitality research",year:"2026",ctx:"Research project",rating:"SELL",cover:"palace",
   sum:"Equity research on a luxury hospitality company: business model, industry and peer analysis, a three-stage DCF and EV/EBITDA benchmarking against listed peers, ending in a rated call.",
   figs:[["29.6x","EV/EBITDA at the research date"],["21.1x","Peer median EV/EBITDA"],["12.1%","WACC"],["5.5%","Terminal growth"]],
   method:["Business-model, industry and competitive positioning analysis","Financial forecasts from historical statements","Three-stage DCF (WACC 12.1%, terminal growth 5.5%)","EV/EBITDA benchmarking against listed hospitality peers","Key-risk assessment"],
@@ -612,7 +612,7 @@ const CASES=[
   find:["At the research date the stock traded at 29.6x EV/EBITDA against a 21.1x peer median — a premium the forecasts did not justify, supporting a SELL rating (2026)."],
   deliv:["~35-page equity research report","Valuation model"],
   docs:[["Read the report",D.leela]]},
- {id:"endurance-technologies",co:["Endurance Technologies"],title:"Endurance Technologies",cat:"Equity Research",label:"Auto components research",year:"2026",ctx:"Research & coursework",rating:"SELL",cover:"gear",
+ {id:"endurance-technologies",logos:["assets/logos/endurance.png"],co:["Endurance Technologies"],title:"Endurance Technologies",cat:"Equity Research",label:"Auto components research",year:"2026",ctx:"Research & coursework",rating:"SELL",cover:"gear",
   sum:"Equity research on an auto-component maker where the revenue forecast was tested five independent ways before one was adopted, with statements projected to FY28 and a DCF cross-checked against an earnings multiple.",
   figs:[["5","Independent revenue-forecast methods"],["15%","Adopted revenue growth"],["14.9%","Geographic cross-check (domestic vs overseas)"],["30x","FY28E EPS cross-check on the DCF"]],
   bars:[["9-year CAGR",11.3],["3-year CAGR",18.4],["Industry growth",12.7],["Broker consensus",16.7],["Segment build",15.3],["Adopted",15,1]],
@@ -621,7 +621,7 @@ const CASES=[
   find:["The five methods ranged from 11.3% to 18.4%; I adopted 15%, which the geographic build (14.9%) independently supported.","The valuation supported a SELL rating at the research date (2026)."],
   deliv:["~35-page equity research report","Financial model (.xls)"],
   docs:[["Research report",D.endR],["Financial model",D.endM]]},
- {id:"lg-electronics-ipo",co:["LG Electronics India"],title:"LG Electronics India IPO",cat:"Capital Markets",label:"IPO valuation & post-listing study",year:"Oct 2025 – 2026",ctx:"Corporate Finance & Valuation coursework · pair project",cover:"ipo",
+ {id:"lg-electronics-ipo",logos:["assets/logos/lg.svg"],co:["LG Electronics India"],title:"LG Electronics India IPO",cat:"Capital Markets",label:"IPO valuation & post-listing study",year:"Oct 2025 – 2026",ctx:"Corporate Finance & Valuation coursework · pair project",cover:"ipo",
   sum:"A valuation and post-listing study of the LG Electronics India IPO: offer structure, subscription and allocation, and the issue price benchmarked against four listed consumer-durables peers — then the stock tracked for a year after listing.",
   figs:[["₹11,607 cr","Offer for sale"],["₹3,475 cr","Anchor book"],["54.02x","Overall subscription (QIB 166.51x)"],["~41%","Discount to the peer median P/E"]],
   bars:[["Issue P/E (FY25)",35.1],["Peer median P/E",59.3,1]],barMax:65,barUnit:"x",
@@ -629,7 +629,7 @@ const CASES=[
   tools:["Excel","P/E and EV/EBITDA comps","RHP analysis"],
   find:["The issue was priced at 35.1x FY25 earnings against a 59.3x peer median — about a 41% discount, implying roughly ₹1,979 per share at peer multiples.","Flagged the parent royalty rising from 1.50% to 1.89% of revenue as a point for investors to watch."],
   deliv:["Case study report and presentation"],docs:[]},
- {id:"endurance-credit-appraisal",co:["Endurance Technologies"],title:"Endurance Technologies — Credit Appraisal",cat:"Credit Analysis",label:"Bank-style credit appraisal",year:"2026",ctx:"Credit Analysis coursework",cover:"credit",
+ {id:"endurance-credit-appraisal",logos:["assets/logos/endurance.png"],co:["Endurance Technologies"],title:"Endurance Technologies — Credit Appraisal",cat:"Credit Analysis",label:"Bank-style credit appraisal",year:"2026",ctx:"Credit Analysis coursework",cover:"credit",
   sum:"A bank-style credit appraisal built on CMA data — leverage, coverage, DSCR, liquidity and the working-capital cycle — with working-capital limits sized under Tandon Method-II and a renewal recommendation.",
   figs:[["Low","Credit-risk rating"],["FY25–FY28","Actuals to projections in CMA format"],["Tandon II","MPBF method under RBI norms"],["5 pages","Credit appraisal report"]],
   method:["CMA data in bank format: FY25–FY26 actuals, FY27E–FY28P projections","Leverage, interest coverage, DSCR and liquidity","Receivables, payables and working-capital cycle","Working-capital limits sized with Tandon Method-II (MPBF, RBI norms)","Early-warning watchpoints to monitor"],
@@ -637,14 +637,14 @@ const CASES=[
   find:["Rated the company low credit risk and recommended renewal of its working-capital limits.","Listed early-warning signals to monitor through the facility's life."],
   deliv:["5-page credit appraisal report","CMA model"],
   docs:[["Credit report",D.cred],["CMA model",D.endM]]},
- {id:"honeywell-elster",co:["Honeywell","Elster"],title:"Honeywell's Acquisition of Elster",cat:"M&A Research",label:"M&A research article",year:"2026",ctx:"Coursework (CIA 3)",cover:"mna",
+ {id:"honeywell-elster",logos:["assets/logos/honeywell.svg",""],co:["Honeywell","Elster"],title:"Honeywell's Acquisition of Elster",cat:"M&A Research",label:"M&A research article",year:"2026",ctx:"Coursework (CIA 3)",cover:"mna",
   sum:"A research article and presentation on Honeywell's 2015 cross-border (US → Germany) acquisition of Elster, a gas, electricity and water metering business — examining the deal rationale and strategic fit.",
   figs:[["2015","Year of the deal"],["US → DE","Cross-border acquisition"],["3","Metering lines: gas, electricity, water"],["~2,000","Words in the research article"]],
   method:["Deal background and rationale","Strategic fit between acquirer and target","Cross-border (US → Germany) context"],
   tools:["Company filings","Deal research"],
   find:["Assessed why adding a gas, electricity and water metering business fitted Honeywell's strategy."],
   deliv:["Research article (~2,000 words)","Presentation"],docs:[]},
- {id:"runwal-drhp-intelligence",co:["Runwal Enterprises"],title:"Runwal Enterprises RHP — DRHP Intelligence Engine",cat:"AI & Analytics",label:"AI-powered financial research",year:"2026",ctx:"Independent project · Python + LLM",feat:true,cover:"doc",
+ {id:"runwal-drhp-intelligence",logos:["assets/logos/runwal.png"],co:["Runwal Enterprises"],title:"Runwal Enterprises RHP — DRHP Intelligence Engine",cat:"AI & Analytics",label:"AI-powered financial research",year:"2026",ctx:"Independent project · Python + LLM",feat:true,cover:"doc",
   sum:"An independent research-automation engine that runs a 10-step review of a 611-page offer document — financials, use of proceeds, governance and red flags — and logs every finding, with its source, in a risk register for an analyst to accept or reject.",
   figs:[["611","Pages of offer document reviewed"],["10","Automated review steps"],["12","Source-cited risk-register entries"],["100%","Citations verified"]],
   flow:[["611 pages","Offer document in"],["10 steps","Automated review"],["12 entries","Source-cited risk register"],["Human","Analyst accepts or rejects"]],
@@ -763,7 +763,7 @@ $('#portrait').src=CONFIG.portrait;
 $('#quad').innerHTML=FOCUS.map(f=>`<div class="qc">${ico(f[0],"")}<h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
 $('#xgrid').innerHTML=EXPERTISE.map((x,i)=>`<button class="xc" data-x="${i}">${ico(x[0])}<h3>${x[1]}</h3><p>${x[2]}</p><div>${x[3].map(t=>`<span class="pill">${t}</span>`).join('')}</div><span class="go">${x[4]==="products"?"See the products":"See the work"} ${arrow}</span></button>`).join('');
 let rcat="All";
-function rcard(c){return `<article class="rc${c.feat&&rcat==="All"?" feat":""}"><div class="cv">${cover(c.cover)}</div><div class="rb">${c.co?`<div class="cos" aria-label="Company">${c.co.map((n,i)=>`<span class="co">${c.logos&&c.logos[i]?`<img src="${c.logos[i]}" alt="${n} logo">`:`<i aria-hidden="true"></i>${n}`}</span>`).join('')}</div>`:""}<div class="meta"><span class="cat">${c.label}</span><span>· ${c.year}</span>${c.rating?`<span class="rate">${c.rating}</span><span class="dated">as of ${c.asof||"research date"}</span>`:""}</div><h3>${c.title}</h3><p>${c.sum.split(/(?<=\.)\s/)[0].replace(/ — .*$/,".")}</p><a class="btn" href="#case-${c.id}">View Project ${arrow}</a></div></article>`}
+function rcard(c){return `<article class="rc${c.feat&&rcat==="All"?" feat":""}"><div class="cv">${cover(c.cover)}</div><div class="rb">${c.co?`<div class="cos" aria-label="Company">${c.co.map((n,i)=>`<span class="co${c.logos&&c.logos[i]?" lg"+(/endurance/.test(c.logos[i])?" dk":""):""}">${c.logos&&c.logos[i]?`<img src="${c.logos[i]}" alt="${n} logo" loading="lazy">`:`<i aria-hidden="true"></i>${n}`}</span>`).join('')}</div>`:""}<div class="meta"><span class="cat">${c.label}</span><span>· ${c.year}</span>${c.rating?`<span class="rate">${c.rating}</span><span class="dated">as of ${c.asof||"research date"}</span>`:""}</div><h3>${c.title}</h3><p>${c.sum.split(/(?<=\.)\s/)[0].replace(/ — .*$/,".")}</p><a class="btn" href="#case-${c.id}">View Project ${arrow}</a></div></article>`}
 function drawR(){
  $('#rfilters').innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===rcat}" data-c="${c}">${c}</button>`).join('');
  $('#rgrid').innerHTML=CASES.filter(c=>rcat==="All"||c.cat===rcat).map(rcard).join('');
@@ -795,7 +795,7 @@ $('#xgrid').addEventListener('click',e=>{const b=e.target.closest('.xc');if(!b)r
 function bars(c){const max=c.barMax||20,u=c.barUnit??"%",pre=c.barPre||"";return `<div class="bars">${c.bars.map(b=>`<div class="brow${b[2]?" hi":""}"><span>${b[0]}</span><span class="tr"><i style="width:${b[1]/max*100}%"></i></span><b>${pre}${b[1]}${u}</b></div>`).join('')}</div>`}
 function caseView(i){
  const c=CASES[i],p=CASES[(i+CASES.length-1)%CASES.length],n=CASES[(i+1)%CASES.length];
- return `<section class="band dh"><div class="wrap"><div><a class="back" href="#research">← All research</a>${c.co?`<div class="cos" aria-label="Company">${c.co.map((n,i)=>`<span class="co">${c.logos&&c.logos[i]?`<img src="${c.logos[i]}" alt="${n} logo">`:`<i aria-hidden="true"></i>${n}`}</span>`).join('')}</div>`:""}<div class="meta"><span class="cat">${c.label}</span><span>· ${c.year}</span><span>· ${c.ctx}</span>${c.rating?`<span class="rate">${c.rating}</span><span style="color:var(--gold)">as of ${c.asof||"research date (2026)"}</span>`:""}</div><h1>${c.title}</h1><p class="s">${c.sum}</p></div><div class="dcv">${cover(c.cover)}</div></div></section>
+ return `<section class="band dh"><div class="wrap"><div><a class="back" href="#research">← All research</a>${c.co?`<div class="cos" aria-label="Company">${c.co.map((n,i)=>`<span class="co${c.logos&&c.logos[i]?" lg"+(/endurance/.test(c.logos[i])?" dk":""):""}">${c.logos&&c.logos[i]?`<img src="${c.logos[i]}" alt="${n} logo" loading="lazy">`:`<i aria-hidden="true"></i>${n}`}</span>`).join('')}</div>`:""}<div class="meta"><span class="cat">${c.label}</span><span>· ${c.year}</span><span>· ${c.ctx}</span>${c.rating?`<span class="rate">${c.rating}</span><span style="color:var(--gold)">as of ${c.asof||"research date (2026)"}</span>`:""}</div><h1>${c.title}</h1><p class="s">${c.sum}</p></div><div class="dcv">${cover(c.cover)}</div></div></section>
  <section class="band" style="padding-top:0"><div class="wrap" style="margin-top:-36px;position:relative"><div class="kf">${c.figs.map(f=>`<div><b>${f[0]}</b><small>${f[1]}</small></div>`).join('')}</div>${c.rating||/₹|x$/.test(c.figs[0][0])?`<p class="dated" style="margin-top:12px">Figures are historical, as of the original research date — not current market data.</p>`:""}
  <div class="dcols"><div>
   ${c.flow?`<div class="dsec"><h2>How the engine works</h2><div class="flow">${c.flow.map(f=>`<div><b>${f[0]}</b><small>${f[1]}</small></div>`).join('')}</div></div>`:""}
