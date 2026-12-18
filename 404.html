@@ -83,6 +83,18 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;display:block}
 .tag i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
 .tag:nth-of-type(2){animation-delay:-1.5s}.tag:nth-of-type(3){animation-delay:-3s}.tag:nth-of-type(4){animation-delay:-4.5s}
 @keyframes bob{50%{transform:translateY(-7px)}}
+.tape{position:absolute;left:0;right:0;bottom:0;z-index:2;background:linear-gradient(180deg,#0f1724cc,#0f1724f2);backdrop-filter:blur(6px);color:#fff;border-top:1px solid #b89b6566;overflow:hidden}
+.tape .lab{position:absolute;left:0;top:0;bottom:0;z-index:2;display:flex;align-items:center;gap:7px;padding:0 12px 0 14px;background:#0f1724;font:800 11.5px Manrope,sans-serif;color:#b89b65;box-shadow:12px 0 14px #0f1724}
+.tape .lab i{width:7px;height:7px;border-radius:50%;background:#4fb1b5;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.trk{display:flex;width:max-content;animation:tape 46s linear infinite;padding-left:100%}
+.tape:hover .trk,.tape:focus-within .trk{animation-play-state:paused}
+@keyframes tape{to{transform:translateX(-50%)}}
+.trk a{display:flex;align-items:center;gap:8px;padding:11px 18px;white-space:nowrap;text-decoration:none;color:#e9edf2;font:600 13px Manrope,sans-serif;border-right:1px solid #ffffff1f}
+.trk a b{color:#fff;font-weight:800}.trk a .up{color:#4fb1b5}.trk a .dn{color:#e8a27c}.trk a small{color:#93a1b4;font-size:12px}
+@media (prefers-reduced-motion:reduce){.trk{padding-left:0;overflow-x:auto;width:auto}.tape .lab{position:static;display:none}}
+.cred{bottom:64px!important}
+
 .cred{position:absolute;left:-28px;bottom:36px;background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 20px 40px -14px #0006}
 .cred b{display:block;font:600 26px "Playfair Display",serif;color:var(--gold)}.cred small{font-size:13px;opacity:.85}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.photo{justify-self:center;max-width:380px;margin-top:10px}.cred{left:-8px}}
@@ -110,11 +122,11 @@ p{margin:0 0 14px}a{color:inherit}img{max-width:100%;display:block}
    </div>
   </div>
   <div class="photo">
-   <div class="frame"><img id="portrait" src="assets/portrait.jpg" alt="Portrait of Siddharth Naik in a navy suit and striped tie" width="761" height="1000" fetchpriority="high"></div>
+   <div class="frame"><img id="portrait" src="assets/portrait.jpg" alt="Portrait of Siddharth Naik in a navy suit and striped tie" width="761" height="1000" fetchpriority="high"><div class="tape" aria-label="Research tape: my historical research calls and builds"><span class="lab"><i></i>Research tape</span><div class="trk" id="trk"></div></div></div>
    <span class="tag l" style="top:9%;left:-12%"><i></i>Equity Research</span>
    <span class="tag r" style="top:31%;right:-8%"><i></i>Financial Modelling</span>
    <span class="tag l" style="top:54%;left:-16%"><i></i>Valuation</span>
-   <span class="tag r" style="bottom:8%;right:-6%"><i></i>AI &amp; Analytics</span>
+   <span class="tag r" style="bottom:17%;right:-6%"><i></i>AI &amp; Analytics</span>
    <div class="cred"><b>8.17</b><small>MBA (Finance) CGPA · 2025–27</small></div>
   </div>
  </div>
@@ -760,6 +772,19 @@ document.querySelectorAll('[data-cfg]').forEach(e=>{if(CONFIG[e.dataset.cfg]&&e.
 function links(){document.querySelectorAll('[data-link]').forEach(a=>{const k=a.dataset.link;a.href=k==="mailto"?"mailto:"+CONFIG.email:k==="tel"?"tel:"+CONFIG.phoneTel:CONFIG[k]||"#"})}
 links();
 $('#portrait').src=CONFIG.portrait;
+/* research tape — historical calls, each dated; edit TAPE to change */
+const TAPE=[
+ ["ITC Hotels","REDUCE","dn","₹150 value vs ₹174 CMP","17 Nov 2026","#case-itc-hotels"],
+ ["The Leela","SELL","dn","29.6x EV/EBITDA vs 21.1x peers","2026","#case-leela-palaces"],
+ ["Endurance Tech","SELL","dn","15% revenue CAGR, tested 5 ways","2026","#case-endurance-technologies"],
+ ["LG Electronics IPO","54.02x","up","subscribed · ~41% below peer P/E","Oct 2025","#case-lg-electronics-ipo"],
+ ["Endurance credit","LOW RISK","up","limits renewal recommended","2026","#case-endurance-credit-appraisal"],
+ ["Runwal RHP","611 pages","up","12 risks logged, 100% cited","2026","#case-runwal-drhp-intelligence"],
+ ["RiskIntel AI","LIVE","up","10 modules · demo online","Nov 2026","#product-riskintel-ai"]
+];
+const tapeItem=t=>`<a href="${t[5]}"><b>${t[0]}</b><span class="${t[2]}">${t[2]==="dn"?"▼":"▲"} ${t[1]}</span>${t[3]}<small>· ${t[4]}</small></a>`;
+$('#trk').innerHTML=TAPE.map(tapeItem).join('')+TAPE.map(tapeItem).join('').replace(/<a /g,'<a tabindex="-1" aria-hidden="true" ');
+
 $('#quad').innerHTML=FOCUS.map(f=>`<div class="qc">${ico(f[0],"")}<h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
 $('#xgrid').innerHTML=EXPERTISE.map((x,i)=>`<button class="xc" data-x="${i}">${ico(x[0])}<h3>${x[1]}</h3><p>${x[2]}</p><div>${x[3].map(t=>`<span class="pill">${t}</span>`).join('')}</div><span class="go">${x[4]==="products"?"See the products":"See the work"} ${arrow}</span></button>`).join('');
 let rcat="All";
